@@ -25,7 +25,7 @@ const About = () => {
             <h2 className="text-sm font-bold text-brand-600 tracking-wide uppercase mb-3">About Us</h2>
             <h3 className="text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">Pioneering the Next Era of Tech Education</h3>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              TechForge was founded with a singular mission: to bridge the gap between traditional education and industry requirements. We believe that coding is not just about syntax, but about solving real-world problems sequentially and creatively.
+              Sai Academy was founded with a singular mission: to bridge the gap between traditional education and industry requirements. We believe that coding is not just about syntax, but about solving real-world problems sequentially and creatively.
             </p>
 
             <div className="space-y-6">

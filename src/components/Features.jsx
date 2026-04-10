@@ -20,7 +20,7 @@ const Features = () => {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           
           <div>
-            <h2 className="text-sm font-bold text-brand-400 tracking-wide uppercase mb-3">Why TechForge?</h2>
+            <h2 className="text-sm font-bold text-brand-400 tracking-wide uppercase mb-3">Why Sai Academy?</h2>
             <h3 className="text-4xl md:text-5xl font-extrabold mb-6 tracking-tight">An Ecosystem Built for Your Growth</h3>
             <p className="text-lg text-slate-400 mb-8 leading-relaxed">
               We don't just teach code, we build careers. Our holistic approach ensures you have the technical skills, the portfolio, and the connections to succeed in the tech industry.
@@ -52,7 +52,7 @@ const Features = () => {
                   <Award className="w-8 h-8" />
                 </div>
                 <h4 className="text-2xl font-bold mb-4">Ready to start your journey?</h4>
-                <p className="text-slate-400">Join thousands of successful alumni who have transformed their careers through TechForge.</p>
+                <p className="text-slate-400">Join thousands of successful alumni who have transformed their careers through Sai Academy.</p>
               </div>
               
               <form className="space-y-4">

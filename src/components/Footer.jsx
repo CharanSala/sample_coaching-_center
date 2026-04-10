@@ -13,7 +13,7 @@ const Footer = () => {
                 <Code2 className="text-white w-5 h-5" />
               </div>
               <span className="text-lg font-extrabold tracking-tight text-white">
-                TechForge
+                Sai Academy
               </span>
             </div>
             <p className="text-sm leading-relaxed mb-6">
@@ -61,7 +61,7 @@ const Footer = () => {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-          <p>&copy; {new Date().getFullYear()} TechForge Institute. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Sai Academy Institute. All rights reserved.</p>
           <p className="flex items-center gap-1">Crafted with <span className="text-red-500">♥</span> for developers</p>
         </div>
       </div>

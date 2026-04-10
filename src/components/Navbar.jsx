@@ -22,7 +22,7 @@ const Navbar = () => {
             <Code2 className="text-white w-6 h-6" />
           </div>
           <span className="text-xl font-extrabold tracking-tight text-slate-900">
-            TechForge
+            Sai Academy
           </span>
         </div>
 
